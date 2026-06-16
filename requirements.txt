@@ -1,0 +1,13 @@
+# Core GPU stack
+cupy-cuda12x
+nvidia-cufft-cu12
+nvidia-cuda-nvrtc-cu12
+
+# cuFFTDx (device FFT) via nvmath-python + numba
+nvmath-python[cu12]
+numba
+numba-cuda
+nvidia-cuda-nvcc-cu12      # provides libnvvm + libdevice for numba
+nvidia-libmathdx-cu12      # provides libmathdx (cuFFTDx)
+
+numpy
